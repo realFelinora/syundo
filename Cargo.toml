@@ -1,0 +1,13 @@
+[package]
+name = "syundo"
+version = "0.1.0"
+edition = "2021"
+description = "Undo pacman transactions, with a rehearsal first"
+license = "MIT"
+repository = "https://github.com/realFelinora/syundo"
+
+[profile.release]
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true

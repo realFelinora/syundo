@@ -1,0 +1,4 @@
+# A static binary keeps working even when an undo is cut off halfway and
+# the C library on disk is not usable.
+[target.x86_64-unknown-linux-gnu]
+rustflags = ["-C", "target-feature=+crt-static"]
