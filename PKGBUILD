@@ -9,7 +9,7 @@ depends=('pacman' 'bash' 'coreutils' 'curl' 'findutils' 'grep' 'libarchive' 'uti
 makedepends=('cargo')
 options=('!lto' '!debug')
 source=("$pkgname-$pkgver.tar.gz::$url/archive/v$pkgver.tar.gz")
-sha256sums=('SKIP')
+sha256sums=('8b904e628f0c5098eddc5a5620b4e29910a45fb7cd8d298b3445bbe357dc4882')
 
 # Static, so it still runs when the libraries on the disk do not.
 export RUSTFLAGS="$RUSTFLAGS -C target-feature=+crt-static"
